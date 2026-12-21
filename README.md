@@ -1,9 +1,5 @@
-# Canada Top Media
+# canadatopmedia.com
 
-The Canada Top Media website, release 4.1, in English and French.
+This domain redirects to https://canadatopmedia.ca. Every page here is a redirect stub that keeps the same path (for example /fr/services/ goes to https://canadatopmedia.ca/fr/services/). GitHub Pages cannot send server-side 301 redirects, so each stub uses a meta refresh, a canonical link and a script redirect, and each page is marked noindex.
 
-- Static site: HTML, CSS, JavaScript and media. No build step is needed to serve it.
-- Every page is marked "noindex" until launch is approved.
-- Enquiry forms are not connected on this host.
-
-© Canada Top Media. All rights reserved.
+Enquiries go to sales@canadatopmedia.ca.
